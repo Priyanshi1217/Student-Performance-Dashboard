@@ -1,0 +1,11 @@
+Student_ID,Name,Section,Python,DBMS,DSA,Classes_Attended,Total_Classes,Attendance_Percentage,Total_Marks,Average_Marks,Grade,Result,Rank,Attendance_Status,Needs_Support,Data_Quality_Flag
+S001,Aarav,A,85,78,90,85,90,94.44,253,84.33,A,Pass,4,Good,No,Clean
+S002,Ananya,A,92,88,95,88,90,97.78,275,91.67,A+,Pass,2,Good,No,Clean
+S003,Rohan,B,67,72,70,70,90,77.78,209,69.67,C,Pass,8,Good,No,Clean
+S004,Meera,B,76,81,79,80,90,88.89,236,78.67,B,Pass,6,Good,No,Clean
+S005,Kabir,A,58,65,62,65,90,72.22,185,61.67,C,Pass,10,Low,Yes,Clean
+S006,Isha,B,89,91,87,89,90,98.89,267,89.0,A,Pass,3,Good,No,Clean
+S007,Arjun,A,73,69,75,72,90,80.0,217,72.33,B,Pass,7,Good,No,Clean
+S008,Diya,B,95,93,97,90,90,100.0,285,95.0,A+,Pass,1,Good,No,Clean
+S009,Vihaan,A,64,70,68,68,90,75.56,202,67.33,C,Pass,9,Good,No,Clean
+S010,Myra,B,81,85,83,84,90,93.33,249,83.0,A,Pass,5,Good,No,Clean
