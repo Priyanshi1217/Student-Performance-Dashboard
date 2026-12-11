@@ -51,15 +51,15 @@ Student-Performance-Dashboard/
 │   └── grade_procedure.sql
 │
 ├── PowerBi/
-│   └── README_PowerBI_Guide.md        # Step-by-step guide (dashboard.pbix pending)
+│   └── README_PowerBI_Guide.md        
 │
 ├── Reports/
-│   ├── charts/                        # Generated Python PNG charts
+│   ├── charts/                       
 │   ├── data_quality_report.md
 │   └── analysis_report.md
 │
 ├── Screenshots/
-│   └── .gitkeep                       # Reserved for Power BI dashboard screenshots
+│   └── .gitkeep                     
 │
 ├── requirements.txt
 ├── README.md
